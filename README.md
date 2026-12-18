@@ -41,7 +41,7 @@ Actively seeking opportunities in Data Analytics, Business Intelligence, Financi
 <h3 align="center">🤝 Let's Connect!</h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/bakali-jabeen-4490811b3">
+<a href="https://www.linkedin.com/in/jabeen-bakali-4490811b3/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 </p>
